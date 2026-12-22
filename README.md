@@ -10,7 +10,7 @@ G.A. Chatzistefanou, A.S. Chen, S. Djordjevic, L.S. Vamvakeridou-Lyroudia, D.A. 
 
 
 ## Repository contents
-- /main : Contains the main scripts for reproducing the analysis
+- /main_scripts : Contains the main scripts for reproducing the analysis
 - /data : Contains the data that could be made available. For the additional data, please refer to the 'virtual testbed data section' below.
 - /doc : Contains additional documentation 
 
