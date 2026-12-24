@@ -6,7 +6,9 @@ G.A. Chatzistefanou, A.S. Chen, S. Djordjevic, L.S. Vamvakeridou-Lyroudia, D.A. 
 
 
 ## Overview
+The flood adaptation measure appraisal framework consists of 4 main modules, as shown below. This repository contains the code for modules (b), (c) and (d). Information about the Caflood flood simulation software (step a) can be found [here](https://www.exeter.ac.uk/research/centres/cws/resources/caddies/). 
 
+![overview](img/1_Framework_v2.png)
 
 
 ## Repository contents
@@ -23,7 +25,7 @@ No case-study data is included. All paths, IDs and coordinates in the scripts ar
 The methodology was demonstrated on a virtual testbed based on a town in the UK. Although in the publication the case study was anonymized, the virtual testbed case study data are not made publicly available to avoid identification of the real location the case study is based on, at the request of local stakeholders to avoid misinterpretation of the results by the public. However, they will be made available upon reasonable and non-commercial requests.
 
 ## Citation 
-G.A. Chatzistefanou, A.S. Chen, S. Djordjevic, L.S. Vamvakeridou-Lyroudia, D.A. Savic. "A framework for flood adaptation measure evaluation incorporating interdependent critical infrastructure service disruptions", International Journal of Disaster Risk Reduction, Under Review
+G.A. Chatzistefanou, A.S. Chen, S. Djordjevic, L.S. Vamvakeridou-Lyroudia, D.A. Savic. "A framework for flood adaptation measure evaluation incorporating interdependent critical infrastructure service disruptions" 
 
 ## License
 The code in this repository is licensed under the MIT License (MIT). See LICENSE.txt <LICENSE.txt>_ for rights and obligations.
